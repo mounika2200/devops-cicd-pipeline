@@ -4,6 +4,6 @@ WORKDIR /app
 
 COPY target/Manjuapp-1.0.war app.war
 
-EXPOSE 8080
+EXPOSE 8081
 
 ENTRYPOINT ["java","-jar","app.war"]
